@@ -1,0 +1,7 @@
+{
+  "team": "meu-time",
+  "members": [
+    { "name": "Estudante 1", "github": "@usuario1" },
+    { "name": "Estudante 2", "github": "@usuario2" }
+  ]
+}
